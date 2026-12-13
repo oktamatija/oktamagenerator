@@ -1457,6 +1457,7 @@ cciammocenter.com
 cda-zalukaj.prv.pl
 cdareporter.com
 cdftradeoption.com
+cdn-defac13.techresource.shop
 cdn.play.sweepstakesalerts.com
 cdn.promotionsonlineusa.com
 cdn.qualityhealth.com
@@ -8143,6 +8144,7 @@ store.parajumpersnettbutikk.com
 store.parajumpersnorway.com
 store.pay.avito.avito.avito.avito.avito.avito.com-id02349.info
 store.pay.avito.avito.avito.avito.avito.avito.com-id90123.info
+store.pay.avito.avito.avito.avito.avito.booking.com-id15421.info
 store.pay.avito.avito.avito.avito.b00king.com-id16313.info
 store.pay.avito.avito.avito.avito.booking.com-id01251.info
 store.pay.avito.avito.avito.avito.booking.com-id23901.info
@@ -8221,10 +8223,12 @@ store.pay.sber.booking.com-id90123.info
 store.pay.sber.com-id20341.info
 store.pay.sber.pay.www.booking.com-id15421.info
 store.pay.sber.www42.com-id23901.info
+store.pay.sberbank.com-id90123.info
 store.pay.sberbank.www.booking.com-id123251.info
 store.pay.www.avito.www.booking.com-id15421.info
 store.pay.www.avito.www.booking.com-id90123.info
 store.pay.www.booking.com-id23901.info
+store.pay.www.booking.id19845672.info
 store.pay.www.mvideo.id19045617.info
 store.pay.www.ozon.id19845672.info
 store.pay.www.www42.com-id23901.info
@@ -8254,6 +8258,7 @@ store.punchonsol.top
 store.punyauang.xyz
 store.q3i5q2r6.stackpathcdn.com
 store.qq51f.short.gy
+store.qttlpn.shop
 store.raif.easypayment.me
 store.re-captha-version-3-277.buzz
 store.reforest-iita.org
@@ -8315,6 +8320,7 @@ store.sberbank.avito.avito.avito.com-id2435141.info
 store.sberbank.avito.avito.avito.pay.booking.com-id20341.info
 store.sberbank.avito.avito.avito.www.booking.com-id02349.info
 store.sberbank.avito.avito.avito.www.booking.com-id23901.info
+store.sberbank.avito.avito.b00klng.com-id16313.info
 store.sberbank.avito.avito.bo0king.com-id16313.info
 store.sberbank.avito.avito.booking.com-id20341.info
 store.sberbank.avito.avito.booking.com-id3212341.info
@@ -10407,6 +10413,7 @@ www.indianetouristvisacoin.wordpress.com
 www.indianevisaonline.com
 www.indianimmigration.org
 www.indianonlinevisas.org
+www.indianvisa-online.org
 www.indianvisa.online
 www.indianvisagov.com
 www.indianvisaonline.org
@@ -10819,6 +10826,7 @@ www.pay.sber.booking.com-id90123.info
 www.pay.sber.sber.www.booking.com-id15421.info
 www.pay.sber.www.booking.com-id23901.info
 www.pay.www.avito.www.booking.com-id123251.info
+www.pay.www.booking.com-id20341.info
 www.pay.www.booklng.com-id129041.info
 www.pearstee.com
 www.peekpok.com
@@ -11345,6 +11353,7 @@ www.yandex.avito.avito.booking.com-id20341.info
 www.yandex.avito.avito.com-id90123.info
 www.yandex.avito.avito.pay.www.booking.com-id01251.info
 www.yandex.avito.avito.sberbank.avito.booking.com-id23901.info
+www.yandex.avito.avito.www.avito.booking.com-id90123.info
 www.yandex.avito.booklng.com-id129041.info
 www.yandex.avito.pay.booking.com-id01251.info
 www.yandex.avito.pay.www.booking.com-id02349.info
@@ -11487,6 +11496,7 @@ yandex.avito.avito.pay.www.booking.com-id01251.info
 yandex.avito.avito.sberbank.avito.booking.com-id23901.info
 yandex.avito.avito.sberbank.booking.com-id90123.info
 yandex.avito.avito.sberbank.com-id90123.info
+yandex.avito.avito.www.avito.www.booking.com-id90123.info
 yandex.avito.b0oking.com-id16313.info
 yandex.avito.booking.com-id02349.info
 yandex.avito.com-id02349.info
