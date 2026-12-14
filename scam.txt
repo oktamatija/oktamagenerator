@@ -8547,6 +8547,7 @@ store.yandex.avito.avito.avito.booking.com-id01251.info
 store.yandex.avito.avito.avito.com-id23901.info
 store.yandex.avito.avito.avito.sber.sberbank.booking.com-id90123.info
 store.yandex.avito.avito.avito.sberbank.com-id90123.info
+store.yandex.avito.avito.avito.www.avito.booking.com-id90123.info
 store.yandex.avito.avito.avito.www.com-id1800853.com
 store.yandex.avito.avito.com-id3212341.info
 store.yandex.avito.avito.pay.avito.avito.avito.com-id809702.com
@@ -10190,6 +10191,7 @@ www.ecomicrolab.com
 www.ecs-online.ffm.to
 www.edgeupgrade.com
 www.edwardjhutley107375938786edwardjrhutley70205433153583usps.com
+www.eksofy.com
 www.ekyfoa.shop
 www.elaka.lk
 www.elitepharmclothing.com
@@ -10917,6 +10919,7 @@ www.ringtoperfection.com
 www.rjgriffith.com
 www.robalmeister.workers.dev
 www.robinmooreband.com
+www.robuxclaims.live
 www.robuxmenu.vip
 www.rockchief.com
 www.rockinlives.com
