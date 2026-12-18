@@ -322,6 +322,7 @@ airsoftamericana.com.br
 airteltower.com
 airtickethelp.com
 airtoff.com
+airup-fi.com
 airup-romania.com
 airupsrbija.com
 airwaydelivery.us
@@ -9921,6 +9922,7 @@ www.aircgd.shop
 www.airmaxskobillige.com
 www.airteltower.com
 www.airtoff.com
+www.airup-fi.com
 www.airup-it.shop
 www.airup-romania.com
 www.airupsrbija.com
@@ -11519,6 +11521,7 @@ yandex.avito.avito.avito.www.booking.com-id809702.com
 yandex.avito.avito.b00king.com-id16313.info
 yandex.avito.avito.b0oking.com-id16313.info
 yandex.avito.avito.booking.com-id20341.info
+yandex.avito.avito.booking.com-id809702.com
 yandex.avito.avito.com-id90123.info
 yandex.avito.avito.pay.booking.com-id20341.info
 yandex.avito.avito.pay.www.booking.com-id01251.info
