@@ -125,6 +125,7 @@
 555sq.com.cn
 556store.com
 5673-us.all.biz
+5g-update.com
 5stardrones.com
 5wzgtq8dpk.com
 65spy7rgcu.com
@@ -7746,6 +7747,7 @@ store-aleteia.org
 store-google-play.com
 store-kaspersky.ru
 store-uni-app.com
+store.1.password-internal.com
 store.1stfinancefirm.wixsite.com
 store.1sttheworld.co
 store.23elon.pro
@@ -8246,6 +8248,7 @@ store.pay.www.ozon.id19845672.info
 store.pay.www.www42.com-id23901.info
 store.pay.www70.com-id23901.info
 store.penguinnow.com
+store.perlatoshoe.com
 store.pharaohstore.com
 store.phirussacmush.net
 store.phototan-cdirect.info
