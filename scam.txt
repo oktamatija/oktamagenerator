@@ -7072,6 +7072,7 @@ sberbank.avito.avito.avito.www.booking.com-id309712.com
 sberbank.avito.avito.b00klng.com-id16313.info
 sberbank.avito.avito.com-id15421.info
 sberbank.avito.avito.com-id23901.info
+sberbank.avito.avito.com-id879712.com
 sberbank.avito.avito.pay.www.booking.com-id15421.info
 sberbank.avito.avito.sber.booking.com-id01251.info
 sberbank.avito.avito.sber.com-id20341.info
@@ -7978,6 +7979,7 @@ store.glitchy.go2cloud.org
 store.gload.info
 store.goglle.com
 store.gonedewcopy.live
+store.gourmetkitchenhouse.shop
 store.govmedcareers.com
 store.gowarehouse.net
 store.goyourheart.com
